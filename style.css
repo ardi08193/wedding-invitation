@@ -564,3 +564,100 @@ footer .script{color:#fff4ea;line-height:1.7}
   #love-story::before{background-position:center center;filter:blur(3px) saturate(.95)}
   #love-story .story-content{background:rgba(255,251,245,.93)}
 }
+
+
+/* Whimsical Traditional Wedding | Lotus garden, pink florals and olive curtains */
+:root{--wine:#943f61;--deep:#1b3829;--ivory:#fff5e8;--soft:#f8e5e9;--gold:#d3b270;--ink:#443b35;--pink:#e9a4c3}
+body{background:#17372f}.site{background:#fff6e9;border:4px solid #cba96a;box-shadow:0 0 50px #081e1bc0}
+.site section:not(.wine):not(.soft):not(#love-story){background:#fff6e9}
+.site section h2{color:#8d4163}
+.site section h2::after{content:"✿ ❀ ✿";color:#d988a9;font-size:19px}
+.accent{color:#ad6986}
+.site section:not(#love-story)::before,.site section:not(#love-story)::after{
+background:url("assets/floral-corner.svg") center/contain no-repeat;
+opacity:.78;filter:saturate(1.2);pointer-events:none
+}
+#cover.hero{
+position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;
+min-height:100svh;padding:82px 23px 100px;color:#fff6e1;
+background:radial-gradient(ellipse at 12% 85%,#52744e,transparent 43%),
+radial-gradient(ellipse at 85% 90%,#486b48,transparent 40%),
+linear-gradient(160deg,#12382e,#2a503d 48%,#112d29)
+}
+#cover.hero::before{
+content:"";position:absolute;z-index:0;inset:13px;border:2px solid #d6b777;
+border-radius:125px 125px 10px 10px;pointer-events:none
+}
+#cover.hero::after{content:"✿";z-index:3;bottom:21px;color:#f4adcc;font-size:22px}
+#cover .whim-stage{
+position:relative;z-index:2;width:min(100%,540px);text-align:center;
+padding:116px 19px 54px;border:3px solid #d9b976;border-radius:16px 16px 100px 100px;
+background:radial-gradient(ellipse at 50% 30%,#57703b,#35491e 67%,#263918);
+box-shadow:inset 0 0 38px #15260b70,0 20px 44px #08150b8a
+}
+#cover .whim-curtain{
+position:absolute;z-index:3;top:23px;left:50%;transform:translateX(-50%);
+width:min(84%,530px);height:132px;
+background:repeating-linear-gradient(100deg,#253714 0 24px,#4c6128 25px 42px,#172a11 43px 56px);
+border:5px solid #e8c986;border-top:0;border-radius:0 0 48% 48%;
+clip-path:polygon(0 0,100% 0,100% 62%,90% 78%,80% 61%,70% 80%,60% 61%,50% 82%,40% 61%,30% 80%,20% 61%,10% 78%,0 62%);
+filter:drop-shadow(0 6px 4px #10240e80)
+}
+#cover .whim-stage .eyebrow{color:#f6ddb0;font-size:10px;letter-spacing:3px}
+#cover .whim-portraits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;max-width:430px;margin:42px auto 28px}
+#cover .whim-portrait{
+position:relative;min-width:0;aspect-ratio:3/4;padding:6px;
+border:4px double #f3d58a;border-radius:50%;background:#b45a83;
+box-shadow:0 0 0 5px #e7a8c1,0 7px 16px #1d2715a6
+}
+#cover .whim-portrait::before{content:"✿";position:absolute;z-index:3;top:-26px;left:50%;transform:translateX(-50%);font-size:33px;color:#f3aed0;text-shadow:0 2px #7e3854}
+#cover .whim-portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 30%;border-radius:50%;border:2px solid #ffdf9e}
+#cover .whim-names{margin:25px auto}
+#cover h1{
+font:400 clamp(34px,7.7vw,64px)/1.5 "Brittany Signature","Great Vibes",cursive;
+margin:0;color:#fce4bf;text-wrap:balance;overflow-wrap:anywhere;text-shadow:2px 3px #172310
+}
+#cover #heroDate{font:18px "Playfair Display",serif;color:#f5dfb4;letter-spacing:1.4px}
+#cover .ornament{color:#f3b3ce;font-size:23px}
+#cover .guest-label{margin:26px 0 12px;color:#fff1dc}
+#cover .button.light{color:#51362b;background:#f3d7ac;border:2px solid #bd8b65;border-radius:30px;box-shadow:0 4px #36291e}
+#cover .whim-lotus{position:absolute;z-index:3;left:0;right:0;bottom:8px;display:flex;justify-content:space-around;pointer-events:none}
+#cover .whim-lotus span{font-size:clamp(30px,7vw,56px);filter:drop-shadow(0 4px 5px #13251b);animation:lotus-sway 5s ease-in-out infinite}
+#cover .whim-lotus span:nth-child(2){animation-delay:-1.5s}
+#cover .whim-lotus span:nth-child(3){animation-delay:-3s}
+@keyframes lotus-sway{50%{transform:translateY(-8px)}}
+#couple .couple-grid{display:flex;flex-direction:column;align-items:center}
+#couple .couple-grid article{background:transparent;border:0;box-shadow:none;max-width:440px}
+#couple .couple-grid img{border-radius:50%;width:min(100%,305px);border:8px solid #e8a2bb;outline:3px double #c9a96d;box-shadow:0 14px 25px #45223033}
+#couple .couple-grid .script{color:#964263}
+#couple .couple-divider b{color:#ae7287;font-size:60px}
+#quran-verse.verse-section{background:#fff1de}
+#quran-verse .verse-shell{background:#fff5e8;border:4px double #caab70}
+#love-story{background:#e9dfcf}
+#love-story::before{filter:blur(2px) saturate(1.1)}
+#love-story::after{background:rgba(244,222,213,.3)}
+#love-story .story-content{background:rgba(255,246,231,.91);border:3px solid #d3a1b4;border-radius:35px 7px 35px 7px}
+#love-story .story-dot{background:#e7a3bd;color:#763b57;border:2px solid #d2b478}
+#countdown{background:radial-gradient(ellipse at top,#667849,#2e4d32 64%,#1b3329);color:#fff3de}
+#countdown h2{color:#fff0ce}
+#countdown .timer>div{background:#3b5237c9;border:3px double #dbbd85;border-radius:45% 45% 12px 12px}
+#event .panel,#location .panel,#gifts .panel{background:#fff1da;border:4px double #c9a76d;box-shadow:5px 8px 0 #e0afbc}
+#rsvp .form{background:#fff1e0;border:4px double #cda86c;border-radius:90px 90px 12px 12px;box-shadow:5px 8px 0 #dfa7b7}
+#rsvp .form::before{content:"✿ ❀ ✿";color:#c57a9c}
+#rsvp .form input,#rsvp .form select,#rsvp .form textarea{background:#fffaf1;border:2px solid #d5a5b4}
+.button.solid{background:#974968;color:#fff7e9;border:2px solid #d5b473;border-radius:30px}
+#wishes{background:#f6dfe6}
+#wishes .wish{background:#fff2e5;border:2px solid #d29db1;border-radius:26px 7px 26px 7px}
+.site footer.wine{background:radial-gradient(ellipse at top,#597249,#2a4631 65%,#1a3027);border-top:7px double #d6b575}
+.site footer .script{color:#f8d5e3}
+.music{background:#af6082;color:white;border:3px double #f4d6a3}
+@media(max-width:480px){
+#cover.hero{padding:76px 18px 90px}
+#cover .whim-stage{padding:101px 13px 48px}
+#cover .whim-curtain{height:105px;top:23px}
+#cover .whim-portraits{gap:12px}
+#cover .whim-portrait{padding:4px;border-width:3px}
+#cover .whim-portrait::before{font-size:26px;top:-22px}
+#cover h1{font-size:clamp(31px,8.5vw,49px)}
+}
+@media(prefers-reduced-motion:reduce){#cover .whim-lotus span{animation:none}}
