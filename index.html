@@ -6,7 +6,7 @@
 <meta name="description" content="Undangan pernikahan digital">
 <title>Our Wedding | Digital Invitation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat&family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Kalam&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat&family=Cormorant+Garamond:wght@600&family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Kalam&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=whimsical-20261130-2"><script src="config.js?v=love-story-20261119" defer></script><script src="script.js?v=love-story-20261119" defer></script>
 
 <style>
@@ -111,6 +111,108 @@
     document.getElementById('heroNames').textContent = 'Biru & Ratih';
   });
 </script>
+
+<style>
+.site main, .site footer.wine {
+  --paper: #fcf9f2;
+  --maroon: #782a36;
+  --rule: #e7d9d2;
+  color: #4b3337;
+  background: var(--paper);
+}
+.site main > section:is([id]), .site footer.wine {
+  padding: 48px clamp(16px, 6vw, 32px);
+  background: var(--paper);
+  color: #4b3337;
+  border: 0;
+  border-top: 1px solid var(--rule);
+}
+.site main > section[id]::before, .site main > section[id]::after,
+.site main > section h2::after, .site footer.wine::before, .site footer.wine::after { content: none; }
+.site main > section h2, .site footer.wine .script {
+  margin: 4px 0 16px;
+  color: var(--maroon);
+  font: 500 clamp(34px, 8vw, 45px)/1.15 "Caveat", "Segoe Script", cursive;
+  letter-spacing: normal;
+}
+.site main .eyebrow, .site footer .eyebrow { color: var(--maroon); letter-spacing: .14em; }
+.site main .panel, #quran-verse .verse-shell {
+  margin: 16px auto 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  box-shadow: none;
+}
+.site main .panel::before, #rsvp .form::before { content: none; }
+#quran-verse.verse-section { display: block; min-height: 0; }
+#quran-verse .verse-translation { font: italic 16px/1.7 Georgia, serif; margin: 12px auto; }
+#quran-verse .verse-reference { color: var(--maroon); }
+#couple .couple-grid { gap: 24px; margin: 22px auto 0; }
+#couple .couple-grid article { padding: 0; }
+#couple .couple-grid article + article::before {
+  content: ""; display: block; width: 32px; height: 1px; margin: 0 auto 24px; background: var(--rule);
+}
+#couple .couple-grid article img {
+  width: min(100%, 184px); margin: 0 auto 11px; border: 0;
+  border-radius: 4px; outline: 0; box-shadow: none; object-position: center 28%;
+}
+#couple .couple-grid article .script {
+  color: var(--maroon); margin: 0;
+  font: 500 clamp(32px, 8vw, 40px)/1.1 "Caveat", "Segoe Script", cursive;
+}
+#couple .couple-grid article p { margin: 5px 0; }
+#couple .couple-grid article .parents {
+  white-space: nowrap;
+  font: 600 clamp(13px, 4vw, 18px)/1.25 "Cormorant Garamond", Georgia, serif;
+  color: var(--maroon);
+}
+#love-story .story-timeline { max-width: 455px; margin: 17px auto 0; }
+#love-story .story-timeline::before { content: none; }
+#love-story .story-moment {
+  display: grid; grid-template-columns: 47px minmax(0, 1fr); gap: 10px;
+  align-items: start; margin: 0; padding: 12px 0; border-bottom: 1px solid var(--rule); text-align: left;
+}
+#love-story .story-time { margin: 0; font: 400 17px "Kalam", cursive; color: var(--maroon); }
+#love-story .story-moment summary { color: var(--maroon); cursor: pointer; font-weight: 600; }
+#love-story .story-moment details p { margin: 5px 0 0; }
+#love-story .story-ending { padding: 0; background: none; text-shadow: none; }
+#event .event-month { color: var(--maroon); font: 400 22px "Kalam", cursive; margin: 0; }
+#event .event-week {
+  display: grid; grid-template-columns: repeat(5, 1fr);
+  max-width: 290px; margin: 10px auto 17px; color: var(--maroon);
+}
+#event .event-week span { display: grid; justify-items: center; }
+#event .event-week b { display: grid; place-items: center; width: 32px; height: 32px; font-weight: 400; }
+#event .event-week .selected b { border: 1px solid; border-radius: 55% 45% 51% 46%; transform: rotate(-8deg); font-weight: 600; }
+#event #eventDate { margin: 6px 0; font: inherit; }
+#countdown .timer { max-width: 330px; margin: 15px auto 0; }
+#countdown .timer > div { padding: 0; border: 0; background: none; color: var(--maroon); }
+#countdown .timer strong { font-size: 27px; }
+.site main .panel h3 { color: var(--maroon); font: 600 16px "DM Sans", sans-serif; }
+.site main .button {
+  background: var(--maroon); color: #fffaf4; border: 1px solid var(--maroon);
+  border-radius: 30px; letter-spacing: normal; text-transform: none;
+}
+.site main .button:hover { background: #63212c; }
+#rsvp .form {
+  padding: 0; max-width: 365px; border: 0; border-radius: 0; background: none; box-shadow: none;
+}
+#rsvp .form input, #rsvp .form select, #rsvp .form textarea {
+  background: #fffdf8; border: 1px solid #cfb5b4; border-radius: 4px;
+}
+#wishes .wish { background: transparent; border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; box-shadow: none; }
+#gifts details { margin-top: 14px; }
+#gifts summary { color: var(--maroon); cursor: pointer; font-weight: 600; }
+#prewedding .gallery {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px; max-width: 330px; margin: 20px auto 0;
+}
+#prewedding .gallery img { display: block; width: 100%; aspect-ratio: 3/4; object-fit: cover; border-radius: 4px; }
+#prewedding .gallery .together {
+  grid-column: 1/-1; width: min(100%, 225px); height: auto; aspect-ratio: auto; justify-self: center;
+}
+</style>
 </head>
 <body>
 <div class="site">
@@ -136,16 +238,14 @@
 <main>
 <section id="quran-verse" class="verse-section reveal" aria-labelledby="verse-heading" lang="en">
   <div class="verse-shell">
-    <p class="eyebrow accent">A VERSE OF LOVE</p>
-    <h2 id="verse-heading">A Love Blessed by His Mercy</h2>
-    <div class="verse-divider" aria-hidden="true">✦</div>
+    <h2 id="verse-heading">A Verse of Love</h2>
     <blockquote class="verse-translation">“Among His signs is that He created for you spouses from among yourselves, so that you may find peace and comfort in one another. And He placed between you love and mercy. Indeed, in this are signs for those who reflect.”</blockquote>
     <p class="verse-reference">Surah Ar-Rum · 30:21</p>
   </div>
 </section>
 <section id="couple" class="reveal">
-<p class="eyebrow accent">TOGETHER WITH OUR FAMILIES</p><h2>Our Beautiful Beginning</h2><p>With love and gratitude, we joyfully invite you to celebrate our wedding.</p>
-<div class="couple-grid"><article><img src="assets/groom.webp.jpg" alt="Groom portrait" loading="lazy" onerror="this.style.display='none'"><h3 class="script" id="groom">XXX</h3><p>Son of</p><p id="groomParents">Mr. XXX & Mrs. XXX</p></article><div class="couple-divider" aria-hidden="true"><span></span><b>&amp;</b><span></span></div><article><img src="assets/bride.webp.jpg" alt="Bride portrait" loading="lazy" onerror="this.style.display='none'"><h3 class="script" id="bride">XXX</h3><p>Daughter of</p><p id="brideParents">Mr. XXX & Mrs. XXX</p></article></div>
+<p class="eyebrow accent">TOGETHER WITH OUR FAMILIES</p><h2>Meet the Couple</h2><p>With love and gratitude, we joyfully invite you to celebrate our wedding.</p>
+<div class="couple-grid"><article><img src="assets/groom.webp.jpg" alt="Groom portrait" loading="lazy" onerror="this.style.display='none'"><h3 class="script" id="groom">XXX</h3><p>Son of</p><p class="parents" id="groomParents">Mr. XXX & Mrs. XXX</p></article><article><img src="assets/bride.webp.jpg" alt="Bride portrait" loading="lazy" onerror="this.style.display='none'"><h3 class="script" id="bride">XXX</h3><p>Daughter of</p><p class="parents" id="brideParents">Mr. XXX & Mrs. XXX</p></article></div>
 </section>
 <section id="love-story" class="love-story reveal" aria-labelledby="love-story-title" lang="en">
   <p class="eyebrow accent">THE JOURNEY OF US</p>
@@ -153,27 +253,23 @@
   <p class="story-intro">From Childhood to Forever</p>
   <div class="story-timeline">
     <article class="story-moment">
-      <div class="story-dot" aria-hidden="true">✦</div>
-      <div class="story-content"><p class="story-time" id="story1Date">2007</p><h3 id="story1Title">Where It All Began</h3><p id="story1Text">It all began in 2007, when two little hearts found themselves in the same elementary school classroom. Amid innocent laughter and carefree days, something quietly began to grow—a feeling we were too young to fully understand. It was more than just an ordinary friendship, something meaningful enough to stay in our hearts all these years.</p></div>
+      <p class="story-time" id="story1Date">2007</p><details open><summary id="story1Title">Where It All Began</summary><p id="story1Text">It all began in 2007, when two little hearts found themselves in the same elementary school classroom. Amid innocent laughter and carefree days, something quietly began to grow—a feeling we were too young to fully understand. It was more than just an ordinary friendship, something meaningful enough to stay in our hearts all these years.</p></details>
     </article>
     <article class="story-moment">
-      <div class="story-dot" aria-hidden="true">✦</div>
-      <div class="story-content"><p class="story-time" id="story2Date">2010</p><h3 id="story2Title">Miles Apart, Still Connected</h3><p id="story2Text">In 2010, life led us down different paths as we continued our education at different schools. Time passed with little conversation, yet we quietly kept up with each other's lives through the small moments shared on social media.</p></div>
+      <p class="story-time" id="story2Date">2010</p><details><summary id="story2Title">Miles Apart, Still Connected</summary><p id="story2Text">In 2010, life led us down different paths as we continued our education at different schools. Time passed with little conversation, yet we quietly kept up with each other's lives through the small moments shared on social media.</p></details>
     </article>
     <article class="story-moment">
-      <div class="story-dot" aria-hidden="true">♡</div>
-      <div class="story-content"><p class="story-time" id="story3Date">2018</p><h3 id="story3Title">Finding Our Way Back</h3><p id="story3Text">Then, in 2018, a simple game unexpectedly brought us together again. What started as casual conversations slowly became a familiar part of our days. Our connection grew once more, but this time, with feelings we understood more clearly. And from that moment on, we chose to walk through life together.</p></div>
+      <p class="story-time" id="story3Date">2018</p><details><summary id="story3Title">Finding Our Way Back</summary><p id="story3Text">Then, in 2018, a simple game unexpectedly brought us together again. What started as casual conversations slowly became a familiar part of our days. Our connection grew once more, but this time, with feelings we understood more clearly. And from that moment on, we chose to walk through life together.</p></details>
     </article>
     <article class="story-moment">
-      <div class="story-dot" aria-hidden="true">✦</div>
-      <div class="story-content"><p class="story-time" id="story4Date">2027</p><h3 id="story4Title">Our Forever Begins</h3><p id="story4Text">Now, in 2027, after years filled with memories, stories, and everything in between, we have decided to begin a new chapter—joining our hearts and making a promise to share the same journey.</p></div>
+      <p class="story-time" id="story4Date">2027</p><details><summary id="story4Title">Our Forever Begins</summary><p id="story4Text">Now, in 2027, after years filled with memories, stories, and everything in between, we have decided to begin a new chapter—joining our hearts and making a promise to share the same journey.</p></details>
     </article>
   </div>
   <div class="story-ending">Our story has never been about how long ago it began, but about how, somehow, we always found our way back to each other.<br><em>And this time, it's forever.</em></div>
 </section>
+<section id="event" class="reveal"><p class="eyebrow accent">THE CELEBRATION</p><h2>Save the Date</h2><p class="event-month">March 2027</p><div class="event-week" aria-hidden="true"><span><small>WED</small><b>17</b></span><span><small>THU</small><b>18</b></span><span><small>FRI</small><b>19</b></span><span class="selected"><small>SAT</small><b>20</b></span><span><small>SUN</small><b>21</b></span></div><article class="panel"><h3>Wedding Ceremony & Reception</h3><p class="detail" id="eventDate">XXX</p><p>10:00–13:00 WIB</p><p id="eventVenue">XXX</p><a class="button solid" id="calendarLink" target="_blank" rel="noopener noreferrer">ADD TO GOOGLE CALENDAR</a></article></section>
 <section class="wine reveal" id="countdown"><p class="eyebrow accent">COUNTING THE DAYS</p><h2>Until We Say I Do</h2><div class="timer"><div><strong id="days">--</strong><small>DAYS</small></div><div><strong id="hours">--</strong><small>HOURS</small></div><div><strong id="minutes">--</strong><small>MINUTES</small></div><div><strong id="seconds">--</strong><small>SECONDS</small></div></div></section>
-<section id="event" class="reveal"><p class="eyebrow accent">THE CELEBRATION</p><h2>Save Our Date</h2><article class="panel"><h3>Wedding Ceremony & Reception</h3><p class="detail" id="eventDate">XXX</p><p id="eventVenue">XXX</p><a class="button solid" id="calendarLink" target="_blank" rel="noopener noreferrer">ADD TO GOOGLE CALENDAR</a></article></section>
-<section id="location" class="soft reveal"><p class="eyebrow accent">THE VENUE</p><h2>Where Love Meets</h2><article class="panel"><p id="venueAddress">XXX</p><a id="mapsLink" class="button solid" target="_blank" rel="noopener noreferrer">OPEN GOOGLE MAPS</a></article></section>
+<section id="location" class="soft reveal"><p class="eyebrow accent">THE VENUE</p><h2>Where to Find Us</h2><article class="panel"><p id="venueAddress">XXX</p><a id="mapsLink" class="button solid" target="_blank" rel="noopener noreferrer">OPEN GOOGLE MAPS</a></article></section>
 <section id="rsvp" class="reveal"><p class="eyebrow accent">KINDLY REPLY</p><h2>RSVP</h2><p>Please let us know if you can celebrate with us.</p>
 <form id="rsvpForm" class="form">
 <label for="fullName">Full Name</label><input name="name" id="fullName" maxlength="120" minlength="2" required placeholder="Your name">
@@ -185,7 +281,15 @@
 <button type="submit" id="submitBtn" class="button solid">SEND RSVP</button><p id="status" role="status" aria-live="polite"></p>
 </form></section>
 <section id="wishes" class="soft reveal"><p class="eyebrow accent">WORDS OF LOVE</p><h2>Wedding Wishes</h2><div id="wishesList" class="wishes-list"><p>Guest wishes will appear here.</p></div></section>
-<section id="gifts" class="reveal"><p class="eyebrow accent">A LITTLE GIFT</p><h2>Wanna give us some gifts?</h2><p>Your presence and prayers mean the world to us.</p><article class="panel"><p class="eyebrow">BANK TRANSFER</p><h3 id="bankName">XXX</h3><p class="detail" id="bankAccount">XXX</p><button type="button" id="copyBank" class="button">COPY ACCOUNT NUMBER</button><div class="divider"></div><p class="eyebrow">GIFT DELIVERY ADDRESS</p><p id="giftAddress">XXX</p><button type="button" id="copyAddress" class="button">COPY ADDRESS</button></article></section>
+<section id="gifts" class="reveal"><p class="eyebrow accent">A LITTLE GIFT</p><h2>Wedding Gifts</h2><p>Your presence and prayers mean the world to us.</p><details class="panel"><summary>Bank transfer &amp; gift delivery</summary><p class="eyebrow">BANK TRANSFER</p><h3 id="bankName">XXX</h3><p class="detail" id="bankAccount">XXX</p><button type="button" id="copyBank" class="button">COPY ACCOUNT NUMBER</button><div class="divider"></div><p class="eyebrow">GIFT DELIVERY ADDRESS</p><p id="giftAddress">XXX</p><button type="button" id="copyAddress" class="button">COPY ADDRESS</button></details></section>
+<section id="prewedding" class="reveal" lang="en" aria-labelledby="prewedding-title">
+  <h2 id="prewedding-title">Prewedding Gallery</h2>
+  <div class="gallery">
+    <img class="together" src="assets/cover.webp.jpg" width="736" height="981" loading="lazy" alt="Biru and Ratih together">
+    <img src="assets/groom.webp.jpg" loading="lazy" alt="Biru's prewedding portrait">
+    <img src="assets/bride.webp.jpg" loading="lazy" alt="Ratih's prewedding portrait">
+  </div>
+</section>
 </main><footer class="wine"><p class="eyebrow accent">WITH ALL OUR LOVE</p><h2 class="script" id="closingNames">XXX & XXX</h2><p>Thank you for your love and prayers.</p></footer>
 </div>
 <button id="musicButton" class="music" type="button" aria-label="Toggle music" aria-pressed="false">♫</button><audio id="bgMusic" preload="none" loop src="assets/music.mp3.mp3"></audio>
