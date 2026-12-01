@@ -177,7 +177,37 @@
 #love-story .story-time { margin: 0; font: 400 17px "Kalam", cursive; color: var(--maroon); }
 #love-story .story-moment summary { color: var(--maroon); cursor: pointer; font-weight: 600; }
 #love-story .story-moment details p { margin: 5px 0 0; }
-#love-story .story-ending { padding: 0; background: none; text-shadow: none; }
+#love-story .story-intro {
+  margin: 0 auto 16px;
+  color: var(--maroon);
+  font: 500 clamp(24px, 6vw, 30px)/1.2 "Caveat", "Segoe Script", cursive;
+  letter-spacing: normal;
+}
+#love-story .story-ending {
+  max-width: 390px;
+  margin: 24px auto 0;
+  padding: 0;
+  background: none;
+  color: #4b3337;
+  font: 600 clamp(19px, 4.6vw, 23px)/1.45 "Cormorant Garamond", Georgia, serif;
+  text-shadow: none;
+}
+#love-story .story-ending em {
+  display: block;
+  margin-top: 9px;
+  color: var(--maroon);
+  font: 500 clamp(25px, 6vw, 32px)/1.2 "Caveat", "Segoe Script", cursive;
+}
+.site main :is(#event, #location, #gifts) .panel {
+  max-width: 390px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  outline: 0;
+  box-shadow: none;
+}
+#gifts .panel[open] summary { margin-bottom: 16px; }
 #event .event-month { color: var(--maroon); font: 400 22px "Kalam", cursive; margin: 0; }
 #event .event-week {
   display: grid; grid-template-columns: repeat(5, 1fr);
