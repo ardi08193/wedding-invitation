@@ -13,7 +13,7 @@
 /* Cover artwork and layout */
 #cover.hero {
   min-height: 100svh;
-  padding: clamp(96px, 17vw, 145px) clamp(30px, 10vw, 78px) clamp(96px, 18vw, 150px);
+  padding: clamp(85px, 14vw, 108px) clamp(30px, 10vw, 78px) clamp(90px, 15vw, 115px);
   color: #414a32;
   background: radial-gradient(ellipse at 50% 38%, #fffdf4 30%, #f4ead5 100%);
 }
@@ -117,6 +117,11 @@
 }
 #cover .cover-botanical::after { inset: 0 -13px 0 auto; transform: scaleX(-1); }
 </style>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    document.getElementById('heroNames').textContent = 'Biru & Ratih';
+  });
+</script>
 </head>
 <body>
 <div class="site">
@@ -128,7 +133,7 @@
 <div class="whim-portrait"><img src="assets/groom.webp.jpg" alt="Biru Laut Wibisono"></div>
 <div class="whim-portrait"><img src="assets/bride.webp.jpg" alt="Ratih Anjani"></div>
 </div>
-<div class="whim-names"><h1 id="heroNames">XXX &amp; XXX</h1><div class="ornament">✿</div><p id="heroDate">XXX</p></div>
+<div class="whim-names"><h1 id="heroNames">Biru &amp; Ratih</h1><div class="ornament">✿</div><p id="heroDate">XXX</p></div>
 <div class="whim-guest"><p class="guest-label">Dear, <strong id="guestName">Honored Guest</strong></p><a class="button light" href="#couple">OPEN INVITATION ↓</a></div>
 </div>
 <div class="cover-botanical" aria-hidden="true"></div>
