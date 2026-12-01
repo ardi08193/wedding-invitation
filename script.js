@@ -22,7 +22,7 @@ if(Array.isArray(c.loveStory)){
 
 const guest = new URLSearchParams(location.search).get("to");
 if (guest) fill("guestName",guest.slice(0,100));
-$("mapsLink").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(c.address);
+$("mapsLink").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(c.mapsAddress || c.address);
 const eventStart = c.dateISO ? new Date(c.dateISO) : null;
 const validDate = eventStart && !isNaN(eventStart.getTime());
 const calendarDate = d => new Date(d.getTime()+7*3600000).toISOString().replace(/[-:]/g,"").replace(/\.\d{3}Z$/,"");
