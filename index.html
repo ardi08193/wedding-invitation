@@ -6,116 +6,104 @@
 <meta name="description" content="Undangan pernikahan digital">
 <title>Our Wedding | Digital Invitation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat&family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Kalam&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=whimsical-20261130-2"><script src="config.js?v=love-story-20261119" defer></script><script src="script.js?v=love-story-20261119" defer></script>
 
 <style>
-/* Cover artwork and layout */
+/* Minimal wedding cover */
 #cover.hero {
   min-height: 100svh;
-  padding: clamp(85px, 14vw, 108px) clamp(30px, 10vw, 78px) clamp(90px, 15vw, 115px);
-  color: #414a32;
-  background: radial-gradient(ellipse at 50% 38%, #fffdf4 30%, #f4ead5 100%);
-}
-#cover.hero::before {
-  inset: 12px;
-  border: 1px solid #a48755;
-  border-radius: 48% 48% 18px 18px / 18% 18% 18px 18px;
-}
-#cover.hero::after { content: none; }
-#cover .whim-stage {
-  width: min(100%, 455px);
   padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: none;
-  box-shadow: none;
+  background: #fcf9f2;
+  color: #782a36;
+  font-family: "Segoe UI", "DM Sans", sans-serif;
 }
-#cover .whim-curtain {
-  z-index: 1;
-  inset: 0 0 auto;
-  transform: none;
+#cover.hero::before, #cover.hero::after { content: none; }
+#cover .invitation {
+  width: min(100%, 385px);
+  padding: 42px clamp(22px, 7vw, 40px) 38px;
+}
+#cover .invitation-intro {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+  text-align: left;
+}
+#cover .announcement {
+  font-size: 15px;
+  font-weight: 650;
+  letter-spacing: .11em;
+  line-height: 1.45;
+}
+#cover .invitation-date {
+  white-space: nowrap;
+  font: 19px "Segoe Print", "Kalam", cursive;
+  transform: rotate(-6deg);
+}
+#cover .invitation-day {
+  display: inline-grid;
+  place-items: center;
+  min-width: 31px;
+  min-height: 30px;
+  border: 1px solid;
+  border-radius: 53% 45% 48% 44%;
+  transform: rotate(9deg);
+}
+#cover #heroDate {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+#cover .invitation-photo { position: relative; margin: 0 8px 21px; }
+#cover .invitation-photo img {
+  display: block;
   width: 100%;
-  height: clamp(245px, 60vw, 420px);
-  border: 0;
-  border-radius: 0;
-  clip-path: none;
-  background: none;
-  filter: none;
+  height: auto;
+  border-radius: 4px;
+}
+#cover .heart {
+  position: absolute;
+  color: #782a36;
+  font: 31px/1 "Segoe Print", "Kalam", cursive;
+  text-shadow: 0 0 3px #fcf9f2, 0 0 2px #fcf9f2;
   pointer-events: none;
 }
-#cover .whim-curtain::before,
-#cover .whim-curtain::after {
-  content: "";
-  position: absolute;
-  inset: 0 auto 0 0;
-  width: 54%;
-  border-bottom-left-radius: 11%;
-  background:
-    repeating-linear-gradient(109deg, transparent 0 7px, #fff0e22b 9px 13px, #702b3e19 16px 24px, transparent 29px 35px),
-    repeating-linear-gradient(119deg, #a76373 0%, #c5818f 8%, #e6afb2 15%, #d08f9a 21%, #ac6c7c 27%);
-  clip-path: shape(from 0 0, line to 100% 0,
-    curve to 46% 18% with 89% 10% / 68% 17%,
-    curve to 13% 72% with 27% 23% / 21% 53%,
-    curve to 19% 100% with 11% 84% / 14% 91%,
-    line to 0 100%, close);
-}
-@supports not (clip-path: shape(from 0 0, line to 100% 0, close)) {
-  #cover .whim-curtain::before,
-  #cover .whim-curtain::after {
-    clip-path: polygon(0 0, 100% 0, 78% 12%, 46% 18%, 31% 29%, 21% 46%, 13% 72%, 14% 88%, 19% 100%, 0 100%);
-  }
-}
-#cover .whim-curtain::after { inset: 0 0 0 auto; transform: scaleX(-1); }
-#cover .whim-stage .eyebrow { margin: 0; color: #535940; letter-spacing: .22em; }
-#cover .whim-portraits {
-  gap: clamp(12px, 4vw, 28px);
-  max-width: 350px;
-  margin: 22px auto 14px;
-}
-#cover .whim-portrait {
-  padding: clamp(4px, 1.3vw, 8px);
-  border: 3px double #8d6939;
-  background: linear-gradient(130deg, #fff2cb, #bb945a 40%, #f6ddaa 69%, #a07845);
-  box-shadow: 0 0 0 1px #e8cf9f, 0 7px 12px #60472925;
-}
-#cover .whim-portrait::before { content: none; }
-#cover .whim-portrait img { border: 1px solid #906c3c; }
-#cover .whim-names { margin: 12px auto 0; }
+#cover .heart-first { left: -14px; top: 15%; transform: rotate(-21deg); }
+#cover .heart-second { right: -13px; bottom: 12%; transform: rotate(18deg); }
 #cover h1 {
-  font: 400 clamp(43px, 11vw, 84px)/1.25 "Great Vibes", cursive;
-  color: #414a32;
+  margin: 0 0 16px;
+  font: 400 clamp(31px, 10vw, 47px)/1.15 "Segoe Script", "Caveat", cursive;
   text-shadow: none;
-  overflow-wrap: normal;
 }
-#cover #heroDate { margin: 4px 0 0; color: #4b503d; font-size: clamp(15px, 4vw, 18px); }
-#cover .ornament { color: #986354; margin: 0; font-size: 18px; }
-#cover .ornament::before, #cover .ornament::after { width: 34px; background: #ab8b5d; }
-#cover .guest-label { color: #414a32; margin: 18px 0 2px; }
-#cover .button.light {
-  color: #fffaf0;
-  background: #4c5739;
-  border: 1px solid #786540;
-  box-shadow: 0 3px 10px #46392229;
+#cover .invitation-guest {
+  margin: 0;
+  font: italic 14px/1.65 Georgia, serif;
+  letter-spacing: normal;
+  overflow-wrap: anywhere;
 }
-#cover .button.light:hover { background: #3d482d; }
-#cover .cover-botanical {
-  position: absolute;
-  z-index: 1;
-  inset: auto 0 0;
-  height: clamp(122px, 30vw, 218px);
-  pointer-events: none;
+#cover .invitation-guest strong { font-style: normal; font-weight: 400; }
+#cover .invitation-open {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 20px;
+  padding: 0 20px;
+  border-radius: 30px;
+  background: #782a36;
+  color: #fffcf5;
+  font-size: 13px;
+  text-decoration: none;
 }
-#cover .cover-botanical::before,
-#cover .cover-botanical::after {
-  content: "";
-  position: absolute;
-  inset: 0 auto 0 -13px;
-  width: min(38%, 255px);
-  background: url("assets/floral-corner.svg") left bottom / contain no-repeat;
-  opacity: .88;
+#cover .invitation-open:hover { background: #63212c; }
+#cover .invitation-open:focus-visible { outline: 2px solid #782a36; outline-offset: 4px; }
+@media (max-width: 340px) {
+  #cover .announcement { font-size: 13px; }
+  #cover .invitation-date { font-size: 16px; }
 }
-#cover .cover-botanical::after { inset: 0 -13px 0 auto; transform: scaleX(-1); }
 </style>
 <script>
   document.addEventListener('DOMContentLoaded', () => {
@@ -126,17 +114,23 @@
 <body>
 <div class="site">
 <header class="hero" id="cover">
-<div class="whim-curtain" aria-hidden="true"></div>
-<div class="whim-stage">
-<p class="eyebrow">THE WEDDING CELEBRATION OF</p>
-<div class="whim-portraits">
-<div class="whim-portrait"><img src="assets/groom.webp.jpg" alt="Biru Laut Wibisono"></div>
-<div class="whim-portrait"><img src="assets/bride.webp.jpg" alt="Ratih Anjani"></div>
-</div>
-<div class="whim-names"><h1 id="heroNames">Biru &amp; Ratih</h1><div class="ornament">✿</div><p id="heroDate">XXX</p></div>
-<div class="whim-guest"><p class="guest-label">Dear, <strong id="guestName">Honored Guest</strong></p><a class="button light" href="#couple">OPEN INVITATION ↓</a></div>
-</div>
-<div class="cover-botanical" aria-hidden="true"></div>
+  <div class="invitation">
+    <div class="invitation-intro">
+      <div class="announcement">WE’RE GETTING<br>MARRIED!</div>
+      <time class="invitation-date" datetime="2027-03-20">
+        <span aria-hidden="true"><span class="invitation-day">20</span> March</span>
+        <span id="heroDate">Saturday, 20 March 2027</span>
+      </time>
+    </div>
+    <figure class="invitation-photo">
+      <img src="assets/cover.webp.jpg" width="736" height="981" alt="Foto prewedding Biru dan Ratih" fetchpriority="high">
+      <span class="heart heart-first" aria-hidden="true">♡</span>
+      <span class="heart heart-second" aria-hidden="true">♡</span>
+    </figure>
+    <h1 id="heroNames">Biru &amp; Ratih</h1>
+    <p class="invitation-guest">To our beloved guest<br><strong id="guestName">Honored Guest</strong></p>
+    <a class="invitation-open" href="#couple">Open Invitation</a>
+  </div>
 </header>
 <main>
 <section id="quran-verse" class="verse-section reveal" aria-labelledby="verse-heading" lang="en">
