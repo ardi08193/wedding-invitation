@@ -1,26 +1,26 @@
 // Update these values before publishing the invitation to guests.
 window.WEDDING_CONFIG = {
-  groom: "Biru Laut Wibisono",
-  bride: "Ratih Anjani",
-  groomFather: "Arya Wibisono",
-  groomMother: "Sri Wibisono",
-  brideFather: "Erlangga Putra",
-  brideMother: "Kasih Kinanti",
-  venue: "Felfest UI",
-  address: "Jl. Prof. DR. Miriam Budiardjo, RW.3, Srengseng Sawah, Kec. Jagakarsa, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12640",
+  groom: "Ardi Maulana Rizki",
+  bride: "Kamila Aprilia",
+  groomFather: "Arsudin",
+  groomMother: "Mila Karmila",
+  brideFather: "Supriadi Nawawi",
+  brideMother: "Siti Patonah",
+  venue: "Kediaman Mempelai Wanita",
+  address: "Jl. Padurenan RT011/ RW02 no.07A, Pabuaran, Kec. Cibinong, Kabupaten Bogor, Jawa Barat 16916",
   dateLabel: "Saturday, 20 March 2027",
   // Use ISO with timezone, e.g. "2027-03-20T10:00:00+07:00".
   dateISO: "2027-03-20T10:00:00+07:00",
   durationMinutes: 180,
-  bankName: "Bank BNI",
-  bankAccount: "7834289263",
-  giftAddress: "Jl. Proklamasi No.74, Kebon Jeruk, Jakarta Barat 11780",
+  bankName: "Bank BNI an. Kamila Aprilia",
+  bankAccount: "1808972982",
+  giftAddress: "Jl. Padurenan RT011/ RW02 no.07A, Pabuaran, Kec. Cibinong, Kabupaten Bogor, Jawa Barat 16916",
   // Our Love Story — edit each year, title, and paragraph here.
   loveStory: [
       {
           "date": "2007",
           "title": "Where It All Began",
-          "text": "It all began in 2007, when two little hearts found themselves in the same elementary school classroom. Amid innocent laughter and carefree days, something quietly began to grow—a feeling we were too young to fully understand. It was more than just an ordinary friendship, something meaningful enough to stay in our hearts all these years."
+          "text": "It all began in 2007, when two little hearts found themselves in the same elementary school classroom. Amid innocent laughter and carefree days, something quietly began to grow a feeling we were too young to fully understand. It was more than just an ordinary friendship, something meaningful enough to stay in our hearts all these years."
       },
       {
           "date": "2010",
@@ -35,7 +35,7 @@ window.WEDDING_CONFIG = {
       {
           "date": "2027",
           "title": "Our Forever Begins",
-          "text": "Now, in 2027, after years filled with memories, stories, and everything in between, we have decided to begin a new chapter—joining our hearts and making a promise to share the same journey."
+          "text": "Now, in 2027, after years filled with memories, stories, and everything in between, we have decided to begin a new chapter joining our hearts and making a promise to share the same journey."
       }
   ],
   // Paste Google Apps Script Web App /exec URL after deployment.
