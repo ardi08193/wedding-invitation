@@ -21,7 +21,7 @@
 #cover.hero::before, #cover.hero::after { content: none; }
 #cover .invitation {
   width: min(100%, 385px);
-  padding: 42px clamp(22px, 7vw, 40px) 38px;
+  padding: 32px clamp(22px, 7vw, 40px);
 }
 #cover .invitation-intro {
   display: flex;
@@ -58,7 +58,7 @@
   overflow: hidden;
   clip-path: inset(50%);
 }
-#cover .invitation-photo { position: relative; margin: 0 8px 21px; }
+#cover .invitation-photo { position: relative; width: min(calc(100% - 16px), 265px); margin: 0 auto 17px; }
 #cover .invitation-photo img {
   display: block;
   width: 100%;
@@ -76,7 +76,8 @@
 #cover .heart-second { right: -13px; bottom: 12%; transform: rotate(18deg); }
 #cover h1 {
   margin: 0 0 16px;
-  font: 400 clamp(31px, 10vw, 47px)/1.15 "Segoe Script", "Caveat", cursive;
+  font: 400 clamp(30px, 9vw, 39px)/1.15 "Segoe Script", "Caveat", cursive;
+  color: inherit;
   text-shadow: none;
 }
 #cover .invitation-guest {
