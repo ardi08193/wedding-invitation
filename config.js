@@ -8,6 +8,7 @@ window.WEDDING_CONFIG = {
   brideMother: "Siti Patonah",
   venue: "Kediaman Mempelai Wanita",
   address: "Jl. Padurenan RT011/ RW02 no.07A, Pabuaran, Kec. Cibinong, Kabupaten Bogor, Jawa Barat 16916",
+  mapsAddress: "GRWW+MW5, Jl. Padurenan, Pabuaran, Kec. Cibinong, Kabupaten Bogor, Jawa Barat 16916",
   dateLabel: "Saturday, 20 March 2027",
   // Use ISO with timezone, e.g. "2027-03-20T10:00:00+07:00".
   dateISO: "2027-03-20T10:00:00+07:00",
