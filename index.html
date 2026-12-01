@@ -226,7 +226,29 @@ body { background: #fcf9f2; }
 #event .event-week span { display: grid; justify-items: center; }
 #event .event-week b { display: grid; place-items: center; width: 32px; height: 32px; font-weight: 400; }
 #event .event-week .selected b { border: 1px solid; border-radius: 55% 45% 51% 46%; transform: rotate(-8deg); font-weight: 600; }
-#event #eventDate { margin: 6px 0; font: inherit; }
+#event .event-details {
+  display: grid;
+  gap: 10px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 16px auto 4px;
+  text-align: left;
+}
+#event .event-details p {
+  display: grid;
+  grid-template-columns: 19px minmax(0, 1fr);
+  align-items: start;
+  gap: 9px;
+  margin: 0;
+  line-height: 1.5;
+}
+#event .event-details svg {
+  width: 19px;
+  height: 19px;
+  margin-top: 2px;
+  color: var(--maroon);
+}
+#event .event-details span { overflow-wrap: anywhere; }
 #countdown .timer { max-width: 330px; margin: 15px auto 0; }
 #countdown .timer > div { padding: 0; border: 0; background: none; color: var(--maroon); }
 #countdown .timer strong { font-size: 27px; }
@@ -308,7 +330,11 @@ body { background: #fcf9f2; }
   </div>
   <div class="story-ending">Our story has never been about how long ago it began, but about how, somehow, we always found our way back to each other.<br><em>And this time, it's forever.</em></div>
 </section>
-<section id="event" class="reveal"><p class="eyebrow accent">THE CELEBRATION</p><h2>Save the Date</h2><p class="event-month">March 2027</p><div class="event-week" aria-hidden="true"><span><small>WED</small><b>17</b></span><span><small>THU</small><b>18</b></span><span><small>FRI</small><b>19</b></span><span class="selected"><small>SAT</small><b>20</b></span><span><small>SUN</small><b>21</b></span></div><article class="panel"><h3>Wedding Ceremony & Reception</h3><p class="detail" id="eventDate">XXX</p><p>10:00–13:00 WIB</p><p id="eventVenue">XXX</p><a class="button solid" id="calendarLink" target="_blank" rel="noopener noreferrer">ADD TO GOOGLE CALENDAR</a></article></section>
+<section id="event" class="reveal"><p class="eyebrow accent">THE CELEBRATION</p><h2>Save the Date</h2><p class="event-month">March 2027</p><div class="event-week" aria-hidden="true"><span><small>WED</small><b>17</b></span><span><small>THU</small><b>18</b></span><span><small>FRI</small><b>19</b></span><span class="selected"><small>SAT</small><b>20</b></span><span><small>SUN</small><b>21</b></span></div><article class="panel"><h3>Wedding Ceremony & Reception</h3><div class="event-details">
+  <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M7.5 3v4m9-4v4M3.5 10h17"/></svg><span id="eventDate">XXX</span></p>
+  <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>10:00–13:00 WIB</span></p>
+  <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 10c0 5-7 10.5-7 10.5S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.25"/></svg><span id="eventVenue">XXX</span></p>
+</div><a class="button solid" id="calendarLink" target="_blank" rel="noopener noreferrer">ADD TO GOOGLE CALENDAR</a></article></section>
 <section class="wine reveal" id="countdown"><p class="eyebrow accent">COUNTING THE DAYS</p><h2>Until We Say I Do</h2><div class="timer"><div><strong id="days">--</strong><small>DAYS</small></div><div><strong id="hours">--</strong><small>HOURS</small></div><div><strong id="minutes">--</strong><small>MINUTES</small></div><div><strong id="seconds">--</strong><small>SECONDS</small></div></div></section>
 <section id="location" class="soft reveal"><p class="eyebrow accent">THE VENUE</p><h2>Where to Find Us</h2><article class="panel"><p id="venueAddress">XXX</p><a id="mapsLink" class="button solid" target="_blank" rel="noopener noreferrer">OPEN GOOGLE MAPS</a></article></section>
 <section id="rsvp" class="reveal"><p class="eyebrow accent">KINDLY REPLY</p><h2>RSVP</h2><p>Please let us know if you can celebrate with us.</p>
