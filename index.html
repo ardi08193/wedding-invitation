@@ -323,12 +323,13 @@ body { background: #fcf9f2; }
   <figure id="opening-illustration">
     <svg width="0" height="0" aria-hidden="true" focusable="false" class="illustration-filter">
       <defs>
-        <filter id="illustration-ink" color-interpolation-filters="sRGB">
+        <filter id="illustration-ink" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
           <feColorMatrix type="matrix" values="
             0 0 0 0 .55
             0 0 0 0 .23
             0 0 0 0 .26
-            0 -1.45 0 0 1.365"/>
+            0 -1.45 0 0 1.365" result="ink"/>
+          <feComposite in="ink" in2="SourceAlpha" operator="in"/>
         </filter>
       </defs>
     </svg>
