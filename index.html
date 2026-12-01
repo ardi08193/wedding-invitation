@@ -8,6 +8,115 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=whimsical-20261130-2"><script src="config.js?v=love-story-20261119" defer></script><script src="script.js?v=love-story-20261119" defer></script>
+
+<style>
+/* Cover artwork and layout */
+#cover.hero {
+  min-height: 100svh;
+  padding: clamp(96px, 17vw, 145px) clamp(30px, 10vw, 78px) clamp(96px, 18vw, 150px);
+  color: #414a32;
+  background: radial-gradient(ellipse at 50% 38%, #fffdf4 30%, #f4ead5 100%);
+}
+#cover.hero::before {
+  inset: 12px;
+  border: 1px solid #a48755;
+  border-radius: 48% 48% 18px 18px / 18% 18% 18px 18px;
+}
+#cover.hero::after { content: none; }
+#cover .whim-stage {
+  width: min(100%, 455px);
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+#cover .whim-curtain {
+  z-index: 1;
+  inset: 0 0 auto;
+  transform: none;
+  width: 100%;
+  height: clamp(245px, 60vw, 420px);
+  border: 0;
+  border-radius: 0;
+  clip-path: none;
+  background: none;
+  filter: none;
+  pointer-events: none;
+}
+#cover .whim-curtain::before,
+#cover .whim-curtain::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 54%;
+  border-bottom-left-radius: 11%;
+  background:
+    repeating-linear-gradient(109deg, transparent 0 7px, #fff0e22b 9px 13px, #702b3e19 16px 24px, transparent 29px 35px),
+    repeating-linear-gradient(119deg, #a76373 0%, #c5818f 8%, #e6afb2 15%, #d08f9a 21%, #ac6c7c 27%);
+  clip-path: shape(from 0 0, line to 100% 0,
+    curve to 46% 18% with 89% 10% / 68% 17%,
+    curve to 13% 72% with 27% 23% / 21% 53%,
+    curve to 19% 100% with 11% 84% / 14% 91%,
+    line to 0 100%, close);
+}
+@supports not (clip-path: shape(from 0 0, line to 100% 0, close)) {
+  #cover .whim-curtain::before,
+  #cover .whim-curtain::after {
+    clip-path: polygon(0 0, 100% 0, 78% 12%, 46% 18%, 31% 29%, 21% 46%, 13% 72%, 14% 88%, 19% 100%, 0 100%);
+  }
+}
+#cover .whim-curtain::after { inset: 0 0 0 auto; transform: scaleX(-1); }
+#cover .whim-stage .eyebrow { margin: 0; color: #535940; letter-spacing: .22em; }
+#cover .whim-portraits {
+  gap: clamp(12px, 4vw, 28px);
+  max-width: 350px;
+  margin: 22px auto 14px;
+}
+#cover .whim-portrait {
+  padding: clamp(4px, 1.3vw, 8px);
+  border: 3px double #8d6939;
+  background: linear-gradient(130deg, #fff2cb, #bb945a 40%, #f6ddaa 69%, #a07845);
+  box-shadow: 0 0 0 1px #e8cf9f, 0 7px 12px #60472925;
+}
+#cover .whim-portrait::before { content: none; }
+#cover .whim-portrait img { border: 1px solid #906c3c; }
+#cover .whim-names { margin: 12px auto 0; }
+#cover h1 {
+  font: 400 clamp(43px, 11vw, 84px)/1.25 "Great Vibes", cursive;
+  color: #414a32;
+  text-shadow: none;
+  overflow-wrap: normal;
+}
+#cover #heroDate { margin: 4px 0 0; color: #4b503d; font-size: clamp(15px, 4vw, 18px); }
+#cover .ornament { color: #986354; margin: 0; font-size: 18px; }
+#cover .ornament::before, #cover .ornament::after { width: 34px; background: #ab8b5d; }
+#cover .guest-label { color: #414a32; margin: 18px 0 2px; }
+#cover .button.light {
+  color: #fffaf0;
+  background: #4c5739;
+  border: 1px solid #786540;
+  box-shadow: 0 3px 10px #46392229;
+}
+#cover .button.light:hover { background: #3d482d; }
+#cover .cover-botanical {
+  position: absolute;
+  z-index: 1;
+  inset: auto 0 0;
+  height: clamp(122px, 30vw, 218px);
+  pointer-events: none;
+}
+#cover .cover-botanical::before,
+#cover .cover-botanical::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 -13px;
+  width: min(38%, 255px);
+  background: url("assets/floral-corner.svg") left bottom / contain no-repeat;
+  opacity: .88;
+}
+#cover .cover-botanical::after { inset: 0 -13px 0 auto; transform: scaleX(-1); }
+</style>
 </head>
 <body>
 <div class="site">
@@ -22,7 +131,7 @@
 <div class="whim-names"><h1 id="heroNames">XXX &amp; XXX</h1><div class="ornament">✿</div><p id="heroDate">XXX</p></div>
 <div class="whim-guest"><p class="guest-label">Dear, <strong id="guestName">Honored Guest</strong></p><a class="button light" href="#couple">OPEN INVITATION ↓</a></div>
 </div>
-<div class="whim-lotus" aria-hidden="true"><span>🪷</span><span>🍃</span><span>🪷</span></div>
+<div class="cover-botanical" aria-hidden="true"></div>
 </header>
 <main>
 <section id="quran-verse" class="verse-section reveal" aria-labelledby="verse-heading" lang="en">
