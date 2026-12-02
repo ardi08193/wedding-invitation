@@ -317,6 +317,15 @@ body { background: #fcf9f2; }
   #heroNames, .heading-entered {
     animation: heading-entrance 760ms cubic-bezier(.2, .65, .3, 1) both;
   }
+  #prewedding .gallery img.photo-entered {
+    animation: photo-entrance 850ms cubic-bezier(.2, .65, .3, 1) both;
+  }
+  #prewedding .gallery img.photo-entered:nth-of-type(2) { animation-delay: 110ms; }
+  #prewedding .gallery img.photo-entered:nth-of-type(3) { animation-delay: 220ms; }
+  @keyframes photo-entrance {
+    from { opacity: 0; transform: translateY(18px) scale(.97); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
   @keyframes heading-entrance {
     from { opacity: .2; transform: translateY(12px); }
     to { opacity: 1; transform: translateY(0); }
@@ -327,16 +336,17 @@ body { background: #fcf9f2; }
   document.addEventListener('DOMContentLoaded', () => {
     if (!('IntersectionObserver' in window)) return;
 
-    const headings = document.querySelectorAll('main section h2, #closingNames');
+    const animatedElements = document.querySelectorAll('main section h2, #closingNames, #prewedding .gallery img');
     const observer = new IntersectionObserver((entries) => {
       for (const entry of entries) {
         if (!entry.isIntersecting) continue;
-        entry.target.classList.add('heading-entered');
+        const animationClass = entry.target.matches('img') ? 'photo-entered' : 'heading-entered';
+        entry.target.classList.add(animationClass);
         observer.unobserve(entry.target);
       }
     }, { threshold: 0.25 });
 
-    headings.forEach((heading) => observer.observe(heading));
+    animatedElements.forEach((element) => observer.observe(element));
   });
 </script>
 </head>
