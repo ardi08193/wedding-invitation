@@ -318,13 +318,34 @@ body { background: #fcf9f2; }
     animation: heading-entrance 760ms cubic-bezier(.2, .65, .3, 1) both;
   }
   #prewedding .gallery img.photo-entered {
-    animation: photo-entrance 850ms cubic-bezier(.2, .65, .3, 1) both;
+    --entrance-delay: 0ms;
+    --sway-duration: 4.8s;
+    --sway-angle: 1.6deg;
+    --lift: -10px;
+    animation:
+      photo-entrance 780ms cubic-bezier(.2, .65, .3, 1) var(--entrance-delay) both,
+      photo-sway var(--sway-duration) ease-in-out calc(780ms + var(--entrance-delay)) infinite;
   }
-  #prewedding .gallery img.photo-entered:nth-of-type(2) { animation-delay: 110ms; }
-  #prewedding .gallery img.photo-entered:nth-of-type(3) { animation-delay: 220ms; }
+  #prewedding .gallery img.photo-entered:nth-of-type(2) {
+    --entrance-delay: 120ms;
+    --sway-duration: 4.2s;
+    --sway-angle: -2.4deg;
+    --lift: -9px;
+  }
+  #prewedding .gallery img.photo-entered:nth-of-type(3) {
+    --entrance-delay: 240ms;
+    --sway-duration: 5.1s;
+    --sway-angle: 2.3deg;
+    --lift: -12px;
+  }
   @keyframes photo-entrance {
-    from { opacity: 0; transform: translateY(18px) scale(.97); }
-    to { opacity: 1; transform: translateY(0) scale(1); }
+    0% { opacity: 0; transform: translateY(30px) scale(.93); }
+    75% { opacity: 1; transform: translateY(-4px) scale(1.015); }
+    100% { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  @keyframes photo-sway {
+    0%, 100% { transform: translateY(0) rotate(0); }
+    50% { transform: translateY(var(--lift)) rotate(var(--sway-angle)); }
   }
   @keyframes heading-entrance {
     from { opacity: .2; transform: translateY(12px); }
