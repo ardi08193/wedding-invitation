@@ -312,6 +312,33 @@ body { background: #fcf9f2; }
   grid-column: 1/-1; width: min(100%, 225px); height: auto; aspect-ratio: auto; justify-self: center;
 }
 </style>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  #heroNames, .heading-entered {
+    animation: heading-entrance 760ms cubic-bezier(.2, .65, .3, 1) both;
+  }
+  @keyframes heading-entrance {
+    from { opacity: .2; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+</style>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    if (!('IntersectionObserver' in window)) return;
+
+    const headings = document.querySelectorAll('main section h2, #closingNames');
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        entry.target.classList.add('heading-entered');
+        observer.unobserve(entry.target);
+      }
+    }, { threshold: 0.25 });
+
+    headings.forEach((heading) => observer.observe(heading));
+  });
+</script>
 </head>
 <body>
 <div class="site">
